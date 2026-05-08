@@ -1,0 +1,482 @@
+
+
+</style>
+</head>
+
+<body>
+<script>
+    window.alert("مرحبا بك في رحلة الكواكب🌠")
+</script>
+<!-- ☰ همبرجر -->
+<div class="hamburger" onclick="toggleMenu()">☰</div>
+
+<div class="menu" id="menu">
+<a href="#planets">الكواكب</a>
+<a href="#table">المقارنة</a>
+<a href="#facts">الحقائق</a>
+</div>
+
+<header>
+
+<h1> رحلة عبر الكواكب </h1>
+
+<p>
+موقع تعليمي احترافي عن المجموعة الشمسية والكواكب بطريقة جميلة وسهلة.
+</p>
+
+<a href="#planets" class="btn">ابدأ الرحلة 🚀</a>
+
+</header>
+
+<!-- الكواكب -->
+<section id="planets">
+
+<h1 class="title fade"> كواكب المجموعة الشمسية</h1>
+
+<div class="planets">
+
+<div class="card fade">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Mercury_in_true_color.jpg">
+<div class="card-content">
+<h2>عطارد</h2>
+<p>أقرب كوكب للشمس ويتميز بحرارة عالية جداً نهاراً وبرودة شديدة ليلاً.</p>
+</div>
+</div>
+
+<div class="card fade">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Venus-real_color.jpg">
+<div class="card-content">
+<h2>الزهرة</h2>
+<p>كوكب شديد السطوع بسبب غلافه الجوي الكثيف.</p>
+</div>
+</div>
+
+<div class="card fade">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg">
+<div class="card-content">
+<h2>الأرض</h2>
+<p>الكوكب الوحيد المعروف بوجود الحياة والماء.</p>
+</div>
+</div>
+
+<div class="card fade">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg">
+<div class="card-content">
+<h2>المريخ</h2>
+<p>يُعرف بالكوكب الأحمر ويحتوي على جبال وبراكين ضخمة.</p>
+</div>
+</div>
+
+<div class="card fade">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter.jpg">
+<div class="card-content">
+<h2>المشتري</h2>
+<p>أكبر كواكب النظام الشمسي وله عاصفة عملاقة.</p>
+</div>
+</div>
+
+<div class="card fade">
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg">
+<div class="card-content">
+<h2>زحل</h2>
+<p>مشهور بحلقاته الجميلة المكونة من الجليد والصخور.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- معلومات -->
+<section>
+
+<div class="info fade">
+
+<div class="info-text">
+
+<h2> المجموعة الشمسية</h2>
+
+<p>
+تتكون من الشمس والكواكب والأقمار التي تدور حولها.
+الشمس هي المصدر الرئيسي للطاقة والضوء في النظام الشمسي.
+</p>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1200&auto=format&fit=crop">
+
+</div>
+
+</section>
+
+<!-- جدول -->
+<section id="table">
+
+<h1 class="title fade">📊 مقارنة الكواكب</h1>
+
+<table class="fade">
+
+<tr>
+<th>الكوكب</th>
+<th>الأقمار</th>
+<th>الترتيب</th>
+</tr>
+
+<tr><td>عطارد</td><td>0</td><td>1</td></tr>
+<tr><td>الزهرة</td><td>0</td><td>2</td></tr>
+<tr><td>الأرض</td><td>1</td><td>3</td></tr>
+<tr><td>المريخ</td><td>2</td><td>4</td></tr>
+<tr><td>المشتري</td><td>95</td><td>5</td></tr>
+<tr><td>زحل</td><td>146</td><td>6</td></tr>
+
+</table>
+
+</section>
+
+<!-- حقائق -->
+<section id="facts">
+
+<h1 class="title fade"> حقائق فضائية</h1>
+
+<div class="planets">
+
+<div class="card fade">
+<div class="card-content">
+<h2>🚀 حقيقة</h2>
+<p>الضوء يحتاج 8 دقائق للوصول من الشمس إلى الأرض.</p>
+</div>
+</div>
+
+<div class="card fade">
+<div class="card-content">
+<h2>🌍 معلومة</h2>
+<p>المشتري أكبر من الأرض بأكثر من 1300 مرة.</p>
+</div>
+</div>
+
+<div class="card fade">
+<div class="card-content">
+<h2>🪐 مذهل</h2>
+<p>زحل يطفو على الماء بسبب كثافته المنخفضة.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+ تم تصميم الموقع لمشروع المجموعة الشمسية (مجموعة الخزامى)
+</footer>
+
+<script>
+
+/* القائمة */
+function toggleMenu(){
+
+let menu=document.getElementById("menu");
+
+menu.style.display = (menu.style.display==="block") ? "none" : "block";
+
+}
+
+/* الانيميشن */
+const fades=document.querySelectorAll('.fade');
+
+window.addEventListener('scroll',()=>{
+
+fades.forEach(f=>{
+if(f.getBoundingClientRect().top < window.innerHeight-100){
+f.classList.add('show');
+}
+});
+
+});
+
+</script>
+
+<footer>
+    جميع الحقوق محفوظة 2026
+</footer>
+
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>رحلة عبر الكواكب</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cairo',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050816;
+color:white;
+overflow-x:hidden;
+}
+
+/* ===== خلفية النجوم ===== */
+
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background:
+radial-gradient(circle at 20% 30%, rgba(255,255,255,.4) 1px, transparent 1px),
+radial-gradient(circle at 70% 60%, rgba(255,255,255,.5) 1px, transparent 1px),
+radial-gradient(circle at 40% 80%, rgba(255,255,255,.3) 1px, transparent 1px),
+radial-gradient(circle at 90% 20%, rgba(255,255,255,.5) 1px, transparent 1px);
+background-size:250px 250px;
+z-index:-1;
+animation:stars 50s linear infinite;
+}
+
+@keyframes stars{
+from{transform:translateY(0);}
+to{transform:translateY(-500px);}
+}
+
+/* ===== الهيدر ===== */
+
+header{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.8)),
+url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1600&auto=format&fit=crop') center/cover;
+}
+
+header h1{
+font-size:70px;
+color:#7fdfff;
+text-shadow:0 0 20px #00c3ff;
+margin-bottom:20px;
+}
+
+header p{
+font-size:24px;
+max-width:800px;
+line-height:2;
+}
+
+.btn{
+margin-top:30px;
+padding:15px 40px;
+background:#00bfff;
+border:none;
+border-radius:40px;
+font-size:20px;
+color:white;
+cursor:pointer;
+transition:.4s;
+text-decoration:none;
+}
+
+.btn:hover{
+transform:scale(1.1);
+background:#3cdcff;
+box-shadow:0 0 20px #00d9ff;
+}
+
+/* ===== الأقسام ===== */
+
+section{
+padding:100px 10%;
+}
+
+.title{
+text-align:center;
+font-size:50px;
+margin-bottom:70px;
+color:#7fdfff;
+}
+
+/* ===== الكواكب ===== */
+
+.planets{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:35px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+border-radius:25px;
+overflow:hidden;
+transition:.5s;
+position:relative;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 0 30px rgba(0,191,255,.5);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card-content{
+padding:25px;
+}
+
+.card-content h2{
+font-size:35px;
+margin-bottom:15px;
+color:#6fe3ff;
+}
+
+.card-content p{
+line-height:2;
+font-size:18px;
+color:#ddd;
+}
+
+/* ===== معلومات ===== */
+
+.info{
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+align-items:center;
+justify-content:center;
+}
+
+.info-text{
+flex:1;
+min-width:300px;
+}
+
+.info-text h2{
+font-size:45px;
+margin-bottom:20px;
+color:#7fdfff;
+}
+
+.info-text p{
+font-size:20px;
+line-height:2.2;
+color:#ddd;
+}
+
+.info img{
+width:450px;
+border-radius:30px;
+box-shadow:0 0 30px rgba(0,191,255,.4);
+}
+
+/* ===== جدول ===== */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:40px;
+border-radius:20px;
+overflow:hidden;
+}
+
+th,td{
+padding:20px;
+text-align:center;
+}
+
+th{
+background:#00bfff;
+font-size:22px;
+}
+
+td{
+background:rgba(255,255,255,0.05);
+font-size:18px;
+}
+
+tr:hover td{
+background:rgba(0,191,255,0.2);
+}
+
+/* ===== الفوتر ===== */
+
+footer{
+padding:40px;
+text-align:center;
+background:#02040d;
+margin-top:50px;
+font-size:18px;
+color:#aaa;
+}
+
+/* ===== الأنيميشن ===== */
+
+.fade{
+opacity:0;
+transform:translateY(50px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* ========================= */
+/* ☰ قائمة الهمبرجر (إضافة) */
+/* ========================= */
+
+.hamburger{
+position:fixed;
+top:20px;
+right:20px;
+font-size:40px;
+cursor:pointer;
+z-index:1000;
+color:white;
+}
+
+.menu{
+position:fixed;
+top:70px;
+right:20px;
+background:rgba(0,0,0,0.85);
+backdrop-filter:blur(10px);
+padding:15px;
+border-radius:15px;
+display:none;
+z-index:999;
+width:200px;
+}
+
+.menu a{
+display:block;
+color:white;
+text-decoration:none;
+padding:10px;
+border-bottom:1px solid rgba(255,255,255,0.2);
+}
+
+.menu a:hover{
+color:#00c3ff;
+}
+
+
